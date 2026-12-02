@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "everydata": {
+      "url": "https://api.everydata.io/mcp",
+      "headers": { "Authorization": "Bearer ds_your_key" }
+    }
+  }
+}

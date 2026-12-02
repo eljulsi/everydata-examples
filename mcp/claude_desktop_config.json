@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "everydata": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://api.everydata.io/mcp", "--header", "Authorization:${EVERYDATA_AUTH}"],
+      "env": { "EVERYDATA_AUTH": "Bearer ds_your_key" }
+    }
+  }
+}
